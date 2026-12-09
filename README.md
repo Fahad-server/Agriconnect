@@ -93,9 +93,6 @@ Admin accounts authenticate against Django's `auth_user` collection (`is_staff` 
 - **Username:** `Fahad`
 - **Password:** `Fahadk0!`
 
-> [!WARNING]
-> Keep these credentials private or change the admin password if you make this repository public on GitHub.
-
 ### Creating or Resetting an Admin Account
 If you need to create a new admin user or reset an existing admin's password, run:
 ```bash
