@@ -93,18 +93,6 @@ Admin accounts authenticate against Django's `auth_user` collection (`is_staff` 
 - **Username:** `Fahad`
 - **Password:** `Fahadk0!`
 
-### Creating or Resetting an Admin Account
-If you need to create a new admin user or reset an existing admin's password, run:
-```bash
-# Create a new admin superuser
-python manage.py createsuperuser
-
-# Or reset an existing admin's password
-python manage.py changepassword <username>
-```
-
----
-
 ## Deployment (Render)
 
 - **Build command:** `./build.sh`
